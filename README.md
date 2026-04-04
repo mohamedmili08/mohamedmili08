@@ -8,8 +8,8 @@
   </p>
 
   <p>
-   I don't just write code; I craft solutions. From <b>low-level C++</b> and <b>Qt/QML</b> engines <br/>
-   to scalable <b>Docker</b> infrastructures and <b>Web Development</b>.
+   I don't just write code; I craft solutions. From <b>low-level C++</b> <br/>
+   to scalable infrastructures and <b>Web Development</b>.
   </p>
 
 </div>
